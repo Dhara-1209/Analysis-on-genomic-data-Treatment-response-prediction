@@ -1,0 +1,5 @@
+rsid genotype
+rs10000000 AA
+rs20000000 CC
+rs30000000 GG
+

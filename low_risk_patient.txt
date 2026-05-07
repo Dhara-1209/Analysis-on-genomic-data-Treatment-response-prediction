@@ -1,0 +1,4 @@
+rsid genotype
+rs9939609 AA
+rs1421085 AG
+
